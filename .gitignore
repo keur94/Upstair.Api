@@ -1,0 +1,27 @@
+# .gitignore for backend/Upstair.Api
+
+# Build outputs
+bin/
+obj/
+publish/
+artifacts/
+
+# Local config / secrets
+appsettings.*.Local
+secrets.json
+.env
+
+# Runtime DB
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.vs/
+*.user
+*.suo
